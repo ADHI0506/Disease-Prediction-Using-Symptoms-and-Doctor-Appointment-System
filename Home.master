@@ -1,0 +1,61 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Home.master.cs" Inherits="Home" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Untitled Page</title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    
+    <style type="text/css">
+        .auto-style1 {
+            width: 1153px;
+        }
+        .style1 {
+            width: 1812px;
+        }
+    </style>
+    
+</head>
+<body bgcolor="White" style="height: 320px; width: 1580px">
+    <form id="form1" runat="server">
+    
+        <table class="style1" border="2">
+            <tr>
+                <td class="auto-style1">
+                    <asp:Image ID="Image3" runat="server" Height="16px" Width="1567px" 
+                        ImageUrl="~/images/ArticleHorizontal.png" />
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style1">
+                    <asp:Image ID="Image1" runat="server" Height="415px" Width="1617px" 
+                        ImageUrl="~/images/6.jpg" style="margin-left: 3px; margin-right: 0px; margin-top: 0px; margin-bottom: 0px" />
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style1">
+                    <asp:Image ID="Image2" runat="server" Height="16px" Width="1541px" 
+                        ImageUrl="~/images/ArticleHorizontal.png" />
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style1">
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+            <p>
+                <br />
+            </p>
+            <p>
+            </p>
+        
+        </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+        </table>
+        <br />
+    </p>
+    </form>
+</body>
+</html>
